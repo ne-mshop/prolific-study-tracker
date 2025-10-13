@@ -286,9 +286,9 @@ cd prolific-study-tracker
 ### Need Help?
 
 - 📖 Check the [FAQ section](#faq) below
-- 🐛 [Report a bug](https://github.com/YOUR_USERNAME/prolific-study-tracker/issues)
-- 💡 [Request a feature](https://github.com/YOUR_USERNAME/prolific-study-tracker/issues)
-- 📧 Email: your-email@example.com
+- 🐛 [Report a bug](https://github.com/ne-mshop/prolific-study-tracker/issues)
+- 💡 [Request a feature](https://github.com/ne-mshop/prolific-study-tracker/issues)
+- 📧 Email: ne.mshop@gmail.com
 
 ### FAQ
 
