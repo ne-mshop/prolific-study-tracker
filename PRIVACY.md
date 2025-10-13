@@ -156,8 +156,8 @@ This extension's code is available for review. You can verify our privacy claims
 
 If you have questions or concerns about this privacy policy or how your data is handled:
 
-- **GitHub Issues**: [Your repository URL]
-- **Email**: [Your contact email]
+- **GitHub Issues**: https://github.com/ne-mshop/prolific-study-tracker/
+- **Email**: ne.mshop@gmail.com
 
 ## Consent
 
